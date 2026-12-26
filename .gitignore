@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+training_code/runs/*
+!training_code/runs/a03/
+training_code/runs/a03/*
+!training_code/runs/a03/line.npy
