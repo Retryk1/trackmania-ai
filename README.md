@@ -6,18 +6,29 @@ These are the two AIs from my [YouTube videos](https://www.youtube.com/@Retryk1)
 
 You need a Windows PC.
 
-1. Install [Python](https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe). Tick "Add python.exe to PATH" before you click Install Now.
+1. Install [Python](https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe). Tick "Add python.exe to PATH" before you click Install Now. (This picture is from an older version, so the words are slightly different.)
+
+   <img src="pictures/step_python.png" width="480" alt="Tick the PATH box, then click Install Now">
+
 2. Install [TrackMania Nations Forever](https://store.steampowered.com/app/11020/TrackMania_Nations_Forever/) (free on Steam). Open it once and make a profile.
 3. Do this [Steam fix](https://steamcommunity.com/sharedfiles/filedetails/?id=448953593), or the next step won't work.
 4. Install [TMInterface 1.4.3](https://donadigo.com/files/TMInterface/TMInterface_1.4.3_Setup.exe). Newer versions don't work with this.
 5. On this page, click the green Code button, then Download ZIP.
-6. Right-click the ZIP and click Extract All.
+
+   <img src="pictures/step_download.png" width="400" alt="The green Code button and Download ZIP">
+
+6. Open the ZIP and click Extract all.
+
+   <img src="pictures/step_extract.png" width="560" alt="The Extract all button">
 
 ## Watch it drive
 
 1. Open TMInterface from the Start menu. It opens the game.
 2. Start A03-Race.
 3. In the folder you extracted, double-click "Watch Part 1 AI" or "Watch Part 2 AI".
+
+   <img src="pictures/step_watch.png" width="480" alt="The two Watch files">
+
 4. Type a speed and how many laps, or just press Enter twice.
 5. Go back to the game and don't touch the keys.
 
