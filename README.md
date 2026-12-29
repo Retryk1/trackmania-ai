@@ -2,6 +2,14 @@
 
 These are the two AIs from my [YouTube videos](https://www.youtube.com/@Retryk1). They only know one track, A03-Race. The Part 1 AI's best lap is 18.68 and the Part 2 AI's best lap is 18.18.
 
+## If you post it, credit me
+
+You can use this AI, change it and train your own with it. But if you post a video, clip or stream with it, you have to credit me. Put this in the description:
+
+> AI by Retryk: https://www.youtube.com/@Retryk1
+
+Don't post it as your own AI.
+
 ## Install
 
 You need a Windows PC.
